@@ -80,3 +80,6 @@ src/
 ## License
 
 Mashruuc gaar ah — Wasaaradda Amniga Beydhabo / KGS
+
+waxaa sameeyey Eng maslah mohamuud haaji Ali 
+tell 252617179076
